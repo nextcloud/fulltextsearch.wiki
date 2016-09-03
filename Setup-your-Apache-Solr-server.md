@@ -1,0 +1,1 @@
+How to install your Apache Solr server and make it compatible with Nextant. 
