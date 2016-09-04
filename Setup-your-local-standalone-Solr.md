@@ -77,14 +77,3 @@ Voila!
 
 You can now install and set up **Nextant** from your **Nextcloud** administration page.
 
-***
-## Install Solr as a service.
-
-
-Note that you can also install Solr as a service using the script from the bin/ directory:_
-
->     $ sudo bin/install_solr_service.sh /path/to/solr/solr-6.2.0.tgz
-
-**Warning:** The script will create a new user _\(solr\)_, add an init script in _/etc/init.d/_, extract the archive in _/opt/_ and use _/var/solr_ to store its config, core and cache files.
-
-Meaning that you will need to recreate the core (plus add the **filters**) and modify the configuration file to limit the requests to the **localhost**.
