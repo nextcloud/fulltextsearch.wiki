@@ -1,6 +1,6 @@
 Welcome to the nextant wiki!
 
-- Quick guide on setting up your Apache Solr server.
+- [Quick guide on setting up a local standalone Solr.](/daita/nextant/wiki/Setup-your-local-standalone-Solr)
 
 
 
