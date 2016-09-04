@@ -55,7 +55,7 @@ You will now stop and start **Solr** using _./solr stop_ and _./solr start_ from
 
 _Note that you can install Solr as a service using the script from the bin/ directory:_
 
->     $ sudo ./install_solr_service.sh /path/to/solr/solr-6.2.0.tgz
+>     $ sudo bin/install_solr_service.sh /path/to/solr/solr-6.2.0.tgz
 
 
 
