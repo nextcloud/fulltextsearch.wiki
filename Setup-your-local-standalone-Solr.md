@@ -53,16 +53,11 @@ Wait for it to start (30 secondes) and create the core:
 
 You will now stop and start **Solr** using _./solr stop_ and _./solr start_ from the /path/to/solr/solr-6.2.0/bin/ directory. 
 
-_Note that you can install Solr as a service using the script from the bin/ directory:_
-
->     $ sudo bin/install_solr_service.sh /path/to/solr/solr-6.2.0.tgz
-
-
 
 ***
 Optionnaly, you will need a remote access to the webadmin of your Solr; and you might want it to be behind some kind of authentication. We will generate a htpasswd file to store your login and password:
 
->     $ htpasswd -c /path/to/solr/htpasswd admin
+>     $ sudo htpasswd -c /etc/apache2/htpasswd-solr admin
 
 And use **mod_proxy** to display the webadmin at the same address than your Nextcloud like _https://your.cloud/solr/_. So edit /etc/apache2/sites-enabled/your-current-cloud.conf and add this to your current configuration _\(inside the \<VirtualHost:> \</VirtualHost>\)_:
 
@@ -73,7 +68,7 @@ And use **mod_proxy** to display the webadmin at the same address than your Next
     <Location /solr>
       AuthType Basic
       AuthName "solr"
-      AuthUserFile /path/to/solr/htpasswd
+      AuthUserFile /etc/apache2/htpasswd-solr
       Require valid-user
     </Location>
 
@@ -81,3 +76,15 @@ And use **mod_proxy** to display the webadmin at the same address than your Next
 Voila!
 
 You can now install and set up **Nextant** from your **Nextcloud** administration page.
+
+***
+## Install Solr as a service.
+
+
+Note that you can also install Solr as a service using the script from the bin/ directory:_
+
+>     $ sudo bin/install_solr_service.sh /path/to/solr/solr-6.2.0.tgz
+
+**Warning:** The script will create a new user _\(solr\)_, add an init script in _/etc/init.d/_, extract the archive in _/opt/_ and use _/var/solr_ to store its config, core and cache files.
+
+Meaning that you will need to recreate the core (plus add the **filters**) and modify the configuration file to limit the requests to the **localhost**.
