@@ -36,9 +36,9 @@ to
 Now, generate the configuration of the core that **Nextant** will use to store and search its data. We will use a basic configset.
 
 >     $ cd solr/
->     $ cp -fr configsets/basic_configs nextcloud
+>     $ cp -fr configsets/basic_configs nextant
 
-edit the file **nextcloud/conf/managed-schema** and add this line at the end of it _\(before \</schema>\)_ :
+edit the file **nextant/conf/managed-schema** and add this line at the end of it _\(before \</schema>\)_ :
 
     <field name="nextant_owner" type="text_general" indexed="true" stored="true"/>
 
@@ -49,7 +49,7 @@ Looks like we're done here; go back to /path/to/solr/solr-6.2.0/ and start the *
 
 Wait for it to start (30 secondes) and create the core:
 
->     $ bin/solr create -c nextcloud
+>     $ bin/solr create -c nextant
 
 You will now stop and start **Solr** using _./solr stop_ and _./solr start_ from the /path/to/solr/solr-6.2.0/bin/ directory. 
 
