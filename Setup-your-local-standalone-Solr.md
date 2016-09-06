@@ -38,9 +38,13 @@ Now, generate the configuration of the core that **Nextant** will use to store a
 >     $ cd solr/
 >     $ cp -fr configsets/basic_configs nextant
 
-edit the file **nextant/conf/managed-schema** and add this line at the end of it _\(before \</schema>\)_ :
+edit the file **nextant/conf/managed-schema** and add those lines at the end of it _\(before \</schema>\)_ :
 
-    <field name="nextant_owner" type="text_general" indexed="true" stored="true"/>
+    <field name="nextant_owner" type="string" indexed="true" stored="true" multiValued="false" />
+    <field name="nextant_share" type="string" indexed="true" stored="true"  multiValued="true" />
+    <field name="nextant_sharegroup" type="string" indexed="true" stored="true"  multiValued="true" />
+    <field name="nextant_deleted" type="boolean" indexed="true" stored="true"  multiValued="false" />
+
 
 Looks like we're done here; go back to /path/to/solr/solr-6.2.0/ and start the **Solr** servlet
 
