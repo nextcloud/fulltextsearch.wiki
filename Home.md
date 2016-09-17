@@ -4,3 +4,7 @@ Welcome to the nextant wiki!
 
 - [How to install your Solr as a Service.](/daita/nextant/wiki/Setup-your-local-Solr-as-a-Service)
 
+***
+
+- [List of error code.](/daita/nextant/wiki/Error-Code)
+
