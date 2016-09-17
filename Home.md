@@ -6,5 +6,7 @@ Welcome to the nextant wiki!
 
 ***
 
+More documentations about nextant:
+
 - [List of error code.](/daita/nextant/wiki/Error-Code)
 
