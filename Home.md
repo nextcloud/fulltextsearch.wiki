@@ -2,5 +2,5 @@ Welcome to the nextant wiki!
 
 - [Quick guide on setting up a local standalone Solr.](/daita/nextant/wiki/Setup-your-local-standalone-Solr)
 
-
+- [How to install your Solr as a Service.](/daita/nextant/wiki/Setup-your-local-Solr-as-a-Service)
 
