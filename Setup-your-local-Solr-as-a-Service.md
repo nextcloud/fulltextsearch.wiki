@@ -45,6 +45,10 @@ _(Please note that setting SOLR_HOST in /etc/default/solr.in.sh is not effective
 >     $ sudo iptables -A INPUT -p tcp -s localhost --dport 8983 -j ACCEPT
 >     $ sudo iptables -A INPUT -p tcp --dport 8983 -j DROP
 
+use the init script to start the **Solr** servlet: 
+
+>     $ sudo /etc/init.d/solr start
+
 
 Now, generate the core that will be used by Nextant:
 
@@ -53,11 +57,8 @@ Now, generate the core that will be used by Nextant:
 **You need to create the core using the user _\(default: solr\)_ created during the installation.** 
 If you have an error like this: _ERROR: Error CREATEing SolrCore 'nextant': Unable to create core [nextant] Caused by: /var/solr/data/nextant/data_ you will need to delete your code using '_sudo /opt/solr/bin/solr delete -c nextant_' and try again to create your core.
 
-
 **Looks like we're done here;** 
-use the init script to start the **Solr** servlet: 
 
->     $ sudo /etc/init.d/solr start
 
 
 ***
