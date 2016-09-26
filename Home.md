@@ -16,9 +16,15 @@ Installation of _Nextant_ can be done using the _Apps page_ (You will find it in
 - [Download the .zip from the appstore](https://apps.nextcloud.com/apps/nextant), unzip and place the **nextant/** folder in your nextcloud/apps/ (or clone the github and build the app yourself)
 - Enable the app: **./occ app:enable nextant** or enable it using the _Apps_ page.
 
-You should now be able to edit the settings of _Nextant_ from the administration page of your cloud and set the address of your _Solr_. When this is done, you will need to initiate the first indexing of your files:
+### _First step_
+
+Once _Nextant_ is installed, you should be able to edit its settings from the administration page of your cloud and set the address/cpre of your _Solr_. 
+
+After the setup complete, you will need to initiate the first indexing of your files:
 
       $ ./occ nextant:index 
+
+When this is done, you have enabled a full-text search within your own files and shared document of your cloud.
 
 ***
 More documentations about nextant:
