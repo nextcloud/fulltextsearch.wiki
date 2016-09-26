@@ -1,8 +1,24 @@
-Welcome to the nextant wiki!
+Welcome into Nextant Wiki!
+
+_Nextant_ is a gateway between your _Nextcloud_ and a _Solr servlet_. Meaning that you need both installed to enable a full-text search on your files.
+
+***
+### _Installing the Solr servlet_
 
 - [Quick guide on setting up a local standalone Solr.](/daita/nextant/wiki/Setup-your-local-standalone-Solr)
 
-- [How to install your Solr as a Service.](/daita/nextant/wiki/Setup-your-local-Solr-as-a-Service)
+- [How to install Solr as a Service.](/daita/nextant/wiki/Setup-your-local-Solr-as-a-Service)
+
+***
+### _Installing Nextant_
+
+Installation of _Nextant_ can be done using the _Apps page_ (You will find it in the _Tools_ category) or manually:
+- [Download the .zip from the appstore](https://apps.nextcloud.com/apps/nextant), unzip and place the **nextant/** folder in your nextcloud/apps/ (or clone the github and build the app yourself)
+- Enable the app: **./occ app:enable nextant** or enable it using the _Apps_ page.
+
+You should now be able to edit the settings of _Nextant_ from the administration page of your cloud and set the address of your _Solr_. When this is done, you will need to initiate the first indexing of your files:
+
+      $ ./occ nextant:index 
 
 ***
 More documentations about nextant:
