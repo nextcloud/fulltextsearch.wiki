@@ -7,7 +7,7 @@ Welcome to the nextant wiki!
 ***
 More documentations about nextant:
 
-- [Post-install reading](/daita/nextant/wiki/Extracting-&-Live-Update) (**important**)
+- [Post-install reading](/daita/nextant/wiki/Extracting-&-Live-Update) _(**important**)_
 
 - [List of error code](/daita/nextant/wiki/Error-Code)
 
