@@ -1,4 +1,4 @@
-### What you need to know now that you've installed _Nextant_
+### _What you need to know now that you've installed Nextant_
 
 The installation and configuration of _Nextant_ is not over until you run a first indexing:
 
