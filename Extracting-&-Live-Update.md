@@ -16,8 +16,8 @@ and the update of the sharing rights to include (or exclude) documents to the se
 
 This can be done using the _nextant:index_ command but a background process checks every few hours if a new indexing needs to be run. However, you have access to few options:
 
-**'Live Extract'** enables the extraction of its content as soon as the file is uploaded to the cloud,
-**'Live Document Update'** enables the update of sharing rights on the fly.
+- **'Live Extract'** enables the extraction of its content as soon as the file is uploaded to the cloud,
+- **'Live Document Update'** enables the update of sharing rights on the fly.
 
 
 
