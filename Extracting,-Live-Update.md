@@ -21,9 +21,13 @@ This can be done using the _nextant:index_ command but a background process chec
 
 
 ***
-Solr will needs memory when you start indexing/querying a descent number of documents, you can increase the allocated pool of memory (default is 512 MB)by editing _/etc/default/solr.in.sh_ (if Solr is installed as a service):
+Solr will needs memory when you start indexing/querying a descent number of documents, you can increase the allocated pool of memory (default is 512 MB):
 
+- if Solr is installed as a service: by editing _/etc/default/solr.in.sh_
 >      SOLR_HEAP="2048m"
+
+- if Solr is installed as a standalone:
+>      ./bin/solr start -m 2g
 
 
 
