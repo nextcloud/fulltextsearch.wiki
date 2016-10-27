@@ -6,8 +6,7 @@ The installation and configuration of _Nextant_ is not over until you run a firs
 
 _Note: Without that first indexing, no background jobs will be initiated but you can force it to be run as a background job:_
 
-     $ ./occ nextant:index --background --force
-
+     $ ./occ nextant:index --background --unlock
 
 
 ***
