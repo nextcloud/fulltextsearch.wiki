@@ -5,9 +5,9 @@ _Nextant_ is a gateway between your _Nextcloud_ and a _Solr servlet_. Meaning th
 ***
 ### _Installing the Solr servlet_
 
-- [Quick guide on setting up a local standalone Solr.](/daita/nextant/wiki/Setup-your-local-standalone-Solr)
+- [Quick guide on setting up a local standalone Solr.](/nextcloud/nextant/wiki/Setup-your-local-standalone-Solr)
 
-- [How to install Solr as a Service.](/daita/nextant/wiki/Setup-your-local-Solr-as-a-Service)
+- [How to install Solr as a Service.](/nextcloud/nextant/wiki/Setup-your-local-Solr-as-a-Service)
 
 ***
 ### _Installing Nextant_
@@ -29,7 +29,7 @@ When this is done, you have enabled a full-text search within your own files and
 ***
 More documentations about nextant:
 
-- [Post-install reading](/daita/nextant/wiki/Extracting-&-Live-Update) _(**important**)_
+- [Post-install reading](/nextcloud/nextant/wiki/Extracting,-Live-Update) _(**important**)_
 
-- [List of error code](/daita/nextant/wiki/Error-Code)
+- [List of error code](/nextcloud/nextant/wiki/Error-Code)
 
