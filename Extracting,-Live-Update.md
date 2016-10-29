@@ -31,6 +31,6 @@ Solr will needs memory when you start indexing/querying a descent number of docu
 >      ./bin/solr start -m 2g
 
 ***
-[Also, Nextant provide more features, that requiert some more configuration](https://github.com/nextcloud/nextant/wiki/And-some-more-...)
+[Also, Nextant provide more features that requiert some more configuration](https://github.com/nextcloud/nextant/wiki/And-some-more-...)
 
 
