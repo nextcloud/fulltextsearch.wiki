@@ -10,13 +10,14 @@ _Note: Without that first indexing, no background jobs will be initiated but you
 
 
 ***
-Indexing is splited in 2 parts, the extraction that indexes the file content
-and the update of the sharing rights to include (or exclude) documents to the search
+Nextant indexes your documents in 4 differents ways:
 
-This can be done using the _nextant:index_ command but a background process checks every few hours if a new indexing needs to be run. However, you have access to few options:
+Each tick of your crontab (15 minutes), nextant will check your configuration:
+- If no indexes have been started within the last 24 hours, nextant will force a full scan+index on all your files.
+- If _Live Index_ is not checked the app will scan all your files and index (or update) those who have been created/modified but only if any file has been created/modified/deleted (or its sharing right edited) and if the last index is older than 2 hours (by default ; configurable in the Admin UI).
+- If _Live Index_ is checked, nextant will index/update only the files that have been created/modified within the last 15 minutes.
 
-- **'Live Extract'** enables the extraction of its content as soon as the file is uploaded to the cloud,
-- **'Live Document Update'** enables the update of sharing rights on the fly.
+- If you want instant index/update without waiting for the next tick of your crontab, you will need to execute the **./occ nextant:live** command (in a screen).
 
 
 
@@ -29,5 +30,7 @@ Solr will needs memory when you start indexing/querying a descent number of docu
 - if Solr is installed as a standalone:
 >      ./bin/solr start -m 2g
 
+***
+[Also, Nextant provide more features, that requiert some more configuration](https://github.com/nextcloud/nextant/wiki/And-some-more-...)
 
 
