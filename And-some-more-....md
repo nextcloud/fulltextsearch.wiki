@@ -5,7 +5,7 @@ You can display suggestions when searching:
 
 >     <?xml version="1.0" encoding="UTF-8" ?>
 >     <!DOCTYPE config [
->        <!ENTITY nextant_component SYSTEM "/absolute/path/to/your/nextcloud/apps/nextant/config/solr_nextant.xml">
+>        <!ENTITY nextant_component SYSTEM "/absolute/path/to/your/nextcloud/apps/nextant/config/nextant_solrconfig.xml">
 >        ]>
 
 - add **&nextant_component;** at the end of the file, before **\</config\>**:
