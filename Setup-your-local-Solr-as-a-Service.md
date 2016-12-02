@@ -26,7 +26,7 @@ We will start the installation process. _if you are already running solr (as a s
 
 >     $ sudo ./solr-6.2.0/bin/install_solr_service.sh solr-6.2.0.tgz
 
-[](#security)
+[]{#security}
 By default, **Solr** will listen onto every host of your server. There is two ways of fixing this; you can edit the configuration of your **Solr** or add some iptables rules. You can also do both. 
 
 - Fixing through configuration: 
