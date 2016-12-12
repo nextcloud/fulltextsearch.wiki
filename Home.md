@@ -8,7 +8,7 @@ _Nextant_ is a gateway between your _Nextcloud_ and a _Solr servlet_. Meaning th
 - [Quick guide on setting up a local standalone Solr.](/nextcloud/nextant/wiki/Setup-your-local-standalone-Solr) (small organisation)
 
 - [How to install Solr as a Service.](/nextcloud/nextant/wiki/Setup-your-local-Solr-as-a-Service)
-(small and medium organisation, adviced)
+(small and medium organisation, **adviced**)
 
 - [Install Solr as a SolrCloud](https://cwiki.apache.org/confluence/display/solr/SolrCloud)
 
