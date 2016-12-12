@@ -43,6 +43,13 @@ When choosing **Higher Performance** or **Lower Performance** it is strongly adv
 
 >     ./occ nextant:index --force
 
-- **Live Index** : Select how you wish to enable [Live Index](https://github.com/nextcloud/nextant/wiki/Extracting,-Live-Update). Semaphore will requiert _sysvmsg_ enabled; usually, a single line to uncomment in your **php.ini** will do the trick.
+- **Live Index** : Select how you wish to enable [Live Index](https://github.com/nextcloud/nextant/wiki/Extracting,-Live-Update). Semaphore will require _sysvmsg_ enabled; usually, a single line to uncomment in your **php.ini** will do the trick.
 
-- **Background Index Delay** : 
+- **Background Index Delay** : As explained in [here](https://github.com/nextcloud/nextant/wiki/Extracting,-Live-Update) you can modify the minimum delay to wait before starting a new general index.
+
+- **Number of documents** : Number of documents indexed.
+
+- **Number of segments** : Optimizing your index works like defrag : each time you update the index - _ie. creating/editing file, moving file, editing sharing rights, deleting files, ..._ - you are fragmenting your index into segments. If this number seems too high, you can run:
+
+>     ./occ nextant:optimize
+
