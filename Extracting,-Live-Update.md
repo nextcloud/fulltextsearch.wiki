@@ -10,6 +10,8 @@ _Note: Without that first indexing, no background jobs will be initiated but you
 
 
 ***
+### Live Index
+
 Nextant indexes your documents in 4 differents ways:
 
 Each tick of your crontab (15 minutes), nextant will check your configuration:
@@ -22,6 +24,7 @@ Each tick of your crontab (15 minutes), nextant will check your configuration:
 
 
 ***
+### Memory
 Solr will needs memory when you start indexing/querying a descent number of documents, you can increase the allocated pool of memory (default is 512 MB):
 
 - if Solr is installed as a service: by editing _/etc/default/solr.in.sh_
@@ -29,6 +32,19 @@ Solr will needs memory when you start indexing/querying a descent number of docu
 
 - if Solr is installed as a standalone:
 >      ./bin/solr start -m 2g
+
+***
+### noindex
+
+Your users can create a **.noindex** file in a directory to tell **Nextant** not to index any file from that specific folder and its subfolders.
+
+The easiest way to generate the file is to click on the _plus (+)_ in the _Breadcrumb_ (the navigation bar above the listing of the files). Select **Text File** and name it **.noindex**
+![create .noindex file](https://github.com/nextcloud/nextant/blob/master/screenshots/noindex1.png)
+
+By default, file with its name starting with a dot (.) are hidden. 
+Click the cogwheel icons (Settings) at the left bottom of the Files App to display an configuration panel, including the checkbox **Show hidden files**. This way you will be able to delete the **.noindex** file.
+![create .noindex file](https://github.com/nextcloud/nextant/blob/master/screenshots/noindex2.png)
+
 
 ***
 [Also, Nextant provide more features that requiert some more configuration](https://github.com/nextcloud/nextant/wiki/And-some-more-...)
