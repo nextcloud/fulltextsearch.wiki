@@ -19,9 +19,9 @@ Create a specific folder, [download the last version of Apache Solr](https://luc
 
 >     $ mkdir -p /path/to/solr
 >     $ cd /path/to/solr
->     $ wget http://mirrors.ircam.fr/pub/apache/lucene/solr/6.2.0/solr-6.2.0.tgz
->     $ tar -zxvf solr-6.2.0.tgz
->     $ cd solr-6.2.0/server/
+>     $ wget http://mirrors.ircam.fr/pub/apache/lucene/solr/6.3.0/solr-6.3.0.tgz
+>     $ tar -zxvf solr-6.3.0.tgz
+>     $ cd solr-6.3.0/server/
 
 By default, **Solr** will listen onto every host of your server. You can specify to only use **127.0.0.1** (localhost) by 
 editing **etc/jetty-http.xml** and modify this line _\(around line number 36\)_
