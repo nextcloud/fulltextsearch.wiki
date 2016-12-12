@@ -39,7 +39,7 @@ Now, generate the configuration of the core that **Nextant** will use to store a
 >     $ cp -fr configsets/basic_configs nextant
 
 _Note that the schema of your core will be configured by Nextant._
-Looks like we're done here; go back to /path/to/solr/solr-6.2.0/ and start the **Solr** servlet
+Looks like we're done here; go back to /path/to/solr/solr-6.3.0/ and start the **Solr** servlet
 
 >     $ cd ../..
 >     $ bin/solr start
@@ -48,7 +48,7 @@ Wait for it to start (30 secondes) and create the core:
 
 >     $ bin/solr create -c nextant
 
-You will now stop and start **Solr** using _./solr stop_ and _./solr start_ from the /path/to/solr/solr-6.2.0/bin/ directory. 
+You will now stop and start **Solr** using _./solr stop_ and _./solr start_ from the /path/to/solr/solr-6.3.0/bin/ directory. 
 
 
 ***
