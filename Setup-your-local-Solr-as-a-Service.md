@@ -19,12 +19,12 @@ Assuming you already have java installed.
 
 >     $ mkdir ~/solr_install/
 >     $ cd ~/solr_install/
->     $ wget http://mirrors.ircam.fr/pub/apache/lucene/solr/6.2.0/solr-6.2.0.tgz
->     $ tar -zxvf solr-6.2.0.tgz
+>     $ wget http://mirrors.ircam.fr/pub/apache/lucene/solr/6.3.0/solr-6.3.0.tgz
+>     $ tar -zxvf solr-6.3.0.tgz
 
 We will start the installation process. _if you are already running solr (as a standalone, for example) you have to stop its process first._
 
->     $ sudo ./solr-6.2.0/bin/install_solr_service.sh solr-6.2.0.tgz
+>     $ sudo ./solr-6.3.0/bin/install_solr_service.sh solr-6.3.0.tgz
 
 ## Security
 
