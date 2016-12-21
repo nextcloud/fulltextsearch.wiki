@@ -67,4 +67,11 @@ This command will **optimize** your index by merging its segments. You will need
 >      --commit
 Will commit pending changes to the index.
 
+***
+### ./occ nextant:pick document_id
 
+Display data from the index regarding the document_id.
+To get the ID of a file, display its details (right panel) and click on the icon to display the local link. The number at the end of the shown address if your file ID.
+
+>      --search keyword
+You can search a keyword in the selected document.
