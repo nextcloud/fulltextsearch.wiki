@@ -1,6 +1,6 @@
 You can display suggestions when searching:
 
-- edit the file **\<your_solr_home\>/data/\<your_core\>/conf/solrconfig.xml**
+- edit the file **\<your_solr_home\>/data_driven_schema_configs/conf/solrconfig.xml**
 - add this at the beginning of the file, after the **<?xml version=[...] ?>**:
 
 >     <?xml version="1.0" encoding="UTF-8" ?>
