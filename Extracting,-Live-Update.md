@@ -42,7 +42,7 @@ The easiest way to generate the file is to click on the _plus (+)_ in the _Bread
 ![create .noindex file](https://github.com/nextcloud/nextant/blob/master/screenshots/noindex1.png)
 
 By default, file with its name starting with a dot (.) are hidden. 
-Click the cogwheel icons (Settings) at the left bottom of the Files App to display an configuration panel, including the checkbox **Show hidden files**. This way you will be able to delete the **.noindex** file.
+Click the cogwheel icon (Settings) at the left bottom of the Files App to display a configuration panel, including the checkbox **Show hidden files**. This way you will be able to delete the **.noindex** file.
 ![create .noindex file](https://github.com/nextcloud/nextant/blob/master/screenshots/noindex2.png)
 
 
