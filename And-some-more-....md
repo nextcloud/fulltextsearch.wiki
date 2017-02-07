@@ -40,3 +40,7 @@ to your preferred language, save and exit.
 ###List installed languages
 
 `dpkg -l | grep tesseract | awk -Focr- '{print $2}' | awk '{print $1}' | grep -v ^$`
+
+###More info
+
+https://wiki.apache.org/tika/TikaOCR
