@@ -20,3 +20,23 @@ You can display suggestions when searching:
 >     SOLR_OPTS="$SOLR_OPTS -Dsolr.allow.unsafe.resourceloading=true"
 
 - restart your Solr.
+
+##Change OCR language
+
+`vim /opt/solr/contrib/extraction/lib/tika-parsers-1.13.jar`
+
+open the file `TesseractOCRConfig.properties`
+
+change
+
+`language=eng`
+
+to your preferred language, save and exit.
+
+###Example for german
+
+`language=deu`
+
+###List installed languages
+
+`dpkg -l | grep tesseract | awk -Focr- '{print $2}' | awk '{print $1}' | grep -v ^$`
