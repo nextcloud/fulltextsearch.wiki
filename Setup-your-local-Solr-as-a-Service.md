@@ -19,12 +19,12 @@ Assuming you already have java installed.
 
 >     $ mkdir ~/solr_install/
 >     $ cd ~/solr_install/
->     $ wget http://mirrors.ircam.fr/pub/apache/lucene/solr/6.3.0/solr-6.3.0.tgz
->     $ tar -zxvf solr-6.3.0.tgz
+>     $ wget http://mirrors.ircam.fr/pub/apache/lucene/solr/6.4.1/solr-6.4.1.tgz
+>     $ tar -zxvf solr-6.4.1.tgz
 
 We will start the installation process. _if you are already running solr (as a standalone, for example) you have to stop its process first._
 
->     $ sudo ./solr-6.3.0/bin/install_solr_service.sh solr-6.3.0.tgz
+>     $ sudo ./solr-6.4.1/bin/install_solr_service.sh solr-6.4.1.tgz
 
 ## Security
 
@@ -57,7 +57,7 @@ Now, generate the core that will be used by Nextant:
 >     $ sudo -u solr /opt/solr/bin/solr create -c nextant
 
 **You need to create the core using the user _\(default: solr\)_ created during the installation.** 
-If you have an error like this: _ERROR: Error CREATEing SolrCore 'nextant': Unable to create core [nextant] Caused by: /var/solr/data/nextant/data_ you will need to delete your code using '_sudo /opt/solr/bin/solr delete -c nextant_' and try again to create your core.
+If you have an error like this: _ERROR: Error CREATEing SolrCore 'nextant': Unable to create core [nextant] Caused by: /var/solr/data/nextant/data_ you will need to delete your core using '_sudo /opt/solr/bin/solr delete -c nextant_' and try again to create your core.
 
 **Looks like we're done here;** 
 
