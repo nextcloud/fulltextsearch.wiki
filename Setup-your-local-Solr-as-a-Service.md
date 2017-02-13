@@ -74,7 +74,7 @@ And use **mod_proxy** to display the webadmin at the same address than your Next
     ProxyPass /solr/ http://localhost:8983/solr/
     ProxyPassReverse /solr/ http://localhost:8983/solr/
 
-    <Location /solr>
+    <Location /solr/>
       AuthType Basic
       AuthName "solr"
       AuthUserFile /etc/apache2/htpasswd-solr
