@@ -68,7 +68,7 @@ Optionnaly, you will need a remote access to the webadmin of your Solr; and you 
 
 >     $ sudo htpasswd -c /etc/apache2/htpasswd-solr admin
 
-And use **mod_proxy** to display the webadmin at the same address than your Nextcloud like _https://your.cloud/solr/_. So edit /etc/apache2/sites-enabled/your-current-cloud.conf and add this to your current configuration _\(inside the \<VirtualHost:> \</VirtualHost>\)_:
+And use **mod_proxy** and **mod_proxy_http** to display the webadmin at the same address than your Nextcloud like _https://your.cloud/solr/_. So edit /etc/apache2/sites-enabled/your-current-cloud.conf and add this to your current configuration _\(inside the \<VirtualHost:> \</VirtualHost>\)_:
 
     # Solr
     ProxyPass /solr/ http://localhost:8983/solr/
