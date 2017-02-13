@@ -22,7 +22,7 @@ Installation of _Nextant_ can be done using the _Apps page_ (You will find it in
 
 ### _First step_
 
-Once _Nextant_ is installed, you should be able to edit its settings from the administration page of your cloud and set the address/cpre of your _Solr_. 
+Once _Nextant_ is installed, you should be able to edit its settings from the administration page of your cloud and set the address/core of your _Solr_. 
 
 After the setup complete, you will need to initiate the first indexing of your files:
 
