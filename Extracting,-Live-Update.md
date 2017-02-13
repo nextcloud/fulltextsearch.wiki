@@ -47,6 +47,6 @@ Click the cogwheel icon (Settings) at the left bottom of the Files App to displa
 
 
 ***
-[Also, Nextant provide more features that requiert some more configuration](https://github.com/nextcloud/nextant/wiki/And-some-more-...)
+[Also, Nextant provide more features that require some more configuration](https://github.com/nextcloud/nextant/wiki/And-some-more-...)
 
 
