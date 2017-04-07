@@ -21,7 +21,7 @@ You can display suggestions when searching:
 
 - restart your Solr.
 
-##Change OCR language
+## Change OCR language
 
 `vim /opt/solr/contrib/extraction/lib/tika-parsers-1.13.jar`
 
@@ -33,14 +33,14 @@ change
 
 to your preferred language, save and exit.
 
-###Example for german
+### Example for german
 
 `language=deu`
 
-###List installed languages
+### List installed languages
 
 `dpkg -l | grep tesseract | awk -Focr- '{print $2}' | awk '{print $1}' | grep -v ^$`
 
-###More info
+### More info
 
 https://wiki.apache.org/tika/TikaOCR
