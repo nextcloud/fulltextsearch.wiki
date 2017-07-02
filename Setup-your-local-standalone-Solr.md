@@ -7,7 +7,8 @@ To keep this guide simple, we are assuming that the **Solr** will run on the sam
 If you feel like you need to add some authentication, you can [have a look here](https://cwiki.apache.org/confluence/display/solr/Authentication+and+Authorization+Plugins) after this setup is done.
 
 ***
-Assuming you already have java installed.
+
+Assuming you already have java installed (jdk8 required).
 
 >     $ java -version
 >     java version "1.8.0_101"
@@ -15,13 +16,15 @@ Assuming you already have java installed.
 >     Java HotSpot(TM) 64-Bit Server VM (build 25.101-b13, mixed mode)
 
 
+There older versions of **Solr** available in the various Linux repos, but these versions are not recommended for use with **Nextant**. Instead, we'll use a newer version.
+
 Create a specific folder, [download the last version of Apache Solr](https://lucene.apache.org/solr/) and untar/unzip it there. 
 
 >     $ mkdir -p /path/to/solr
 >     $ cd /path/to/solr
->     $ wget http://mirrors.ircam.fr/pub/apache/lucene/solr/6.3.0/solr-6.3.0.tgz
->     $ tar -zxvf solr-6.3.0.tgz
->     $ cd solr-6.3.0/server/
+>     $ wget http://mirrors.ircam.fr/pub/apache/lucene/solr/6.6.0/solr-6.6.0.tgz
+>     $ tar -zxvf solr-6.6.0.tgz
+>     $ cd solr-6.6.0/server/
 
 By default, **Solr** will listen onto every host of your server. You can specify to only use **127.0.0.1** (localhost) by 
 editing **etc/jetty-http.xml** and modify this line _\(around line number 36\)_
@@ -39,7 +42,7 @@ Now, generate the configuration of the core that **Nextant** will use to store a
 >     $ cp -fr configsets/basic_configs nextant
 
 _Note that the schema of your core will be configured by Nextant._
-Looks like we're done here; go back to /path/to/solr/solr-6.3.0/ and start the **Solr** servlet
+Looks like we're done here; go back to /path/to/solr/solr-6.6.0/ and start the **Solr** servlet
 
 >     $ cd ../..
 >     $ bin/solr start
@@ -48,11 +51,78 @@ Wait for it to start (30 secondes) and create the core:
 
 >     $ bin/solr create -c nextant
 
-You will now stop and start **Solr** using _./solr stop_ and _./solr start_ from the /path/to/solr/solr-6.3.0/bin/ directory. 
+
+***
+
+You will now manually stop and start **Solr** using _./solr stop_ and _./solr start_ from the /path/to/solr/solr-6.6.0/bin/ directory.
+
+To make the **Solr** servlet auto-start at boot and auto-stop at shutdown, we will use init.d.
+
+Make a new script and add it to /etc/init.d:
+>     $ nano /etc/init.d/solr
+
+Copy/paste the following code into your new script:
+>     #!/bin/sh
+>     # kFreeBSD do not accept scripts as interpreters, using #!/bin/sh and sourcing.
+>     if [ true != "$INIT_D_SCRIPT_SOURCED" ] ; then
+>         set "$0" "$@"; INIT_D_SCRIPT_SOURCED=true . /lib/init/init-d-script
+>     fi
+>     ### BEGIN INIT INFO
+>     # Provides:          solr
+>     # Required-Start:    $remote_fs
+>     # Required-Stop:     $remote_fs
+>     # Default-Start:     2 3 4 5
+>     # Default-Stop:      0 1 6
+>     # Short-Description: Solr Search Server
+>     # Description:       Solr Search Server for use with Nextant full-text serch for NextCloud.
+>     ### END INIT INFO
+>     
+>     # Author: Foo Bar <foobar@baz.org>
+>     #
+>     # Please remove the "Author" lines above and replace them
+>     # with your own name if you copy and modify this script.
+>     
+>     # -force is only required if running solr as root
+>     # change /path/to/solr to your actual solr path
+>     # example: /opt/solr/solr-6.6.0/bin/solr start -force
+>     start() {
+>     /path/to/solr/bin/solr start -force
+>     }
+>     
+>     # -force is only required if running solr as root
+>     # change /path/to/solr to your actual solr path
+>     # example: /opt/solr/solr-6.6.0/bin/solr stop
+>     stop() {
+>     /path/to/solr/bin/solr stop
+>     }
+>     case "$1" in
+>     start)
+>     start
+>     ;;
+>     stop)
+>     stop
+>     ;;
+>     
+>     *)
+>     echo $"Usage: $0 {start|stop}"
+>     RETVAL=1
+>     esac
+>     exit 0
+
+Save and exit that file (ctrl+O and ctrl+X in nano).
+
+Make the file executable:
+>     chmod +x /etc/init.d/solr
+
+Now, we let rc.d build the symlinks for us:
+>     update-rc.d solr defaults
+
+Done! Solr server should now auto-start at system startup, and will auto-shutdown at system shutdown.
 
 
 ***
-Optionnaly, you will need a remote access to the webadmin of your Solr; and you might want it to be behind some kind of authentication. We will generate a htpasswd file to store your login and password:
+
+Optionally, you will need a remote access to the webadmin of your Solr; and you might want it to be behind some kind of authentication. We will generate a htpasswd file to store your login and password:
 
 >     $ sudo htpasswd -c /etc/apache2/htpasswd-solr admin
 
