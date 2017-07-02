@@ -16,7 +16,7 @@ Assuming you already have java installed (jdk8 required).
 >     Java HotSpot(TM) 64-Bit Server VM (build 25.101-b13, mixed mode)
 
 
-There older versions of **Solr** available in the various Linux repos, but these versions are not recommended for use with **Nextant**. Instead, we'll use a newer version.
+There are older versions of **Solr** available in the various Linux repos, but these versions are not recommended for use with **Nextant**. Instead, we'll use a newer version.
 
 Create a specific folder, [download the last version of Apache Solr](https://lucene.apache.org/solr/) and untar/unzip it there. 
 
@@ -89,7 +89,6 @@ Copy/paste the following code into your new script. Make sure you replace **/pat
 >     /path/to/solr/bin/solr start -force
 >     }
 >     
->     # -force is only required if running solr as root
 >     # change /path/to/solr to your actual solr path
 >     # example: /opt/solr/solr-6.6.0/bin/solr stop
 >     stop() {
