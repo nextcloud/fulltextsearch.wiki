@@ -61,7 +61,7 @@ To make the **Solr** servlet auto-start at boot and auto-stop at shutdown, we wi
 Make a new script and add it to /etc/init.d:
 >     $ nano /etc/init.d/solr
 
-Copy/paste the following code into your new script:
+Copy/paste the following code into your new script. Make sure you replace **/path/to/solr** with your actual path to where you installed solr. It needs to be changed twice; once for start and once for stop.
 >     #!/bin/sh
 >     # kFreeBSD do not accept scripts as interpreters, using #!/bin/sh and sourcing.
 >     if [ true != "$INIT_D_SCRIPT_SOURCED" ] ; then
