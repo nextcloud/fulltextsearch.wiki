@@ -31,7 +31,7 @@ change
 
 `language=eng`
 
-to your preferred language, save and exit.
+to your preferred language, save, exit and restart Solr.
 
 ### Example for german
 
