@@ -116,6 +116,31 @@ Make the file executable:
 Now, we let rc.d build the symlinks for us:
 >     update-rc.d solr defaults
 
+### For systemd
+```bash
+# Create systemd file
+cat > /etc/systemd/system/solr.service <<EOF
+[Unit]
+Description=Apache Solr for Nextcloud's nextant app fulltext indexing
+After=syslog.target network.target remote-fs.target nss-lookup.target systemd-journald-dev-log.socket
+Before=nginx.service
+
+[Service]
+Type=forking
+WorkingDirectory=/path/to/solr/server
+ExecStart=/path/to/solr/bin/solr start -force
+ExecStop=/path/to/solr/bin/solr stop
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
+EOF
+
+# Enable the service
+systemctl daemon-reload
+systemctl enable solr
+```
+
 Done! Solr server should now auto-start at system startup, and will auto-shutdown at system shutdown.
 
 
