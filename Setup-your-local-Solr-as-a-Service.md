@@ -15,12 +15,14 @@ Assuming you already have java installed.
 >     Java HotSpot(TM) 64-Bit Server VM (build 25.101-b13, mixed mode)
 
 
-[download the last version of Apache Solr](https://lucene.apache.org/solr/) and untar/unzip wherever your want. We will create a specific folder to keep stuff cleaner:
+[download the last version of Apache Solr 6 branch](https://lucene.apache.org/solr/) and untar/unzip wherever your want. We will create a specific folder to keep stuff cleaner:
 
 >     $ mkdir ~/solr_install/
 >     $ cd ~/solr_install/
 >     $ wget http://mirrors.ircam.fr/pub/apache/lucene/solr/6.4.1/solr-6.4.1.tgz
 >     $ tar -zxvf solr-6.4.1.tgz
+
+Please note that Apache Solr 7.x is not supported by Nextant and will never be.
 
 We will start the installation process. _if you are already running solr (as a standalone, for example) you have to stop its process first._
 
