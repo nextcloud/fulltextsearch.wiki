@@ -12,6 +12,7 @@ _Nextant_ is a gateway between your _Nextcloud_ and a _Solr servlet_. Meaning th
 
 - [Install Solr as a SolrCloud](https://cwiki.apache.org/confluence/display/solr/SolrCloud) (big organization)
 
+Please note that Apache Solr 7.x is not supported by Nextant and will never be.
 
 ***
 ### _Installing Nextant_
