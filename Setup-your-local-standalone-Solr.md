@@ -18,7 +18,9 @@ Assuming you already have java installed (jdk8 required).
 
 There are older versions of **Solr** available in the various Linux repos, but these versions are not recommended for use with **Nextant**. Instead, we'll use a newer version.
 
-Create a specific folder, [download the last version of Apache Solr](https://lucene.apache.org/solr/) and untar/unzip it there. 
+Create a specific folder, [download the last version of Apache Solr 6 branch](https://lucene.apache.org/solr/) and untar/unzip it there. 
+
+Please note that Apache Solr 7.x is not supported by Nextant and will never be.
 
 >     $ mkdir -p /path/to/solr
 >     $ cd /path/to/solr
