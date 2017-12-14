@@ -20,13 +20,13 @@ Assuming you already have java installed.
 >     $ mkdir ~/solr_install/
 >     $ cd ~/solr_install/
 >     $ wget http://mirrors.ircam.fr/pub/apache/lucene/solr/6.6.2//solr-6.6.2.tgz
->     $ tar -zxvf solr-6.4.1.tgz
+>     $ tar -zxvf solr-6.6.2.tgz
 
 Please note that Apache Solr 7.x is not supported by Nextant and will never be.
 
 We will start the installation process. _if you are already running solr (as a standalone, for example) you have to stop its process first._
 
->     $ sudo ./solr-6.4.1/bin/install_solr_service.sh solr-6.4.1.tgz
+>     $ sudo ./solr-6.6.2/bin/install_solr_service.sh solr-6.6.2.tgz
 
 ## Security
 
