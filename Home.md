@@ -1,40 +1,27 @@
-Welcome into Nextant Wiki!
+Welcome into FullNextSearch Wiki!
 
-_Nextant_ is a gateway between your _Nextcloud_ and a _Solr servlet_. Meaning that you need both installed to enable a full-text search on your files.
+_FullNextSearch_ is the core App of a full-text search framework for your Nextcloud. 
+To have it operate, and get content indexed, some other Apps are needed: 
 
-***
-### _Installing the Solr servlet_
+- Some **Providers Apps** to extract content from your Nextcloud. 
+- A **Platform App** that communicate with a search platform _(ie. Elastic Search, Solr, ...)_ in order to index the content provided by the **Providers**.   
+_Note: There is no limit to the number of Platform-App to be installed, however only one can be selected from the Admin Interface_
 
-- [Quick guide on setting up a local standalone Solr.](/nextcloud/nextant/wiki/Setup-your-local-standalone-Solr) (small organization)
 
-- [**Adviced**] [How to install Solr as a Service.](/nextcloud/nextant/wiki/Setup-your-local-Solr-as-a-Service)
-(small and medium organization)
+### List of Providers Apps:
 
-- [Install Solr as a SolrCloud](https://cwiki.apache.org/confluence/display/solr/SolrCloud) (big organization)
+- [Files_FullNextSearch](https://github.com/daita/files_fullnextsearch) - Index the files from your users. - 
 
-Please note that Apache Solr 7.x is not supported by Nextant and will never be.
 
-***
-### _Installing Nextant_
 
-Installation of _Nextant_ can be done using the _Apps page_ (You will find it in the _Tools_ category) or manually:
-- [Download the .zip from the appstore](https://apps.nextcloud.com/apps/nextant), unzip and place the **nextant/** folder in your nextcloud/apps/ (or clone the github and build the app yourself)
-- Enable the app: **./occ app:enable nextant** or enable it using the _Apps_ page.
+### List of Platform Apps:
 
-### _First step_
+- [FullNextSearch_ElasticSearch](https://github.com/daita/fullnextsearch_elasticsearch)
 
-Once _Nextant_ is installed, you should be able to edit its settings from the administration page of your cloud and set the address/core of your _Solr_. 
 
-After the setup complete, you will need to initiate the first indexing of your files:
 
-      $ ./occ nextant:index 
 
-When this is done, you have enabled a full-text search within your own files and shared document of your cloud.
 
-***
-More documentations about nextant:
+# Documentations
 
-- [Post-install reading](/nextcloud/nextant/wiki/Extracting,-Live-Update) _(**important**)_
-
-- [List of error code](/nextcloud/nextant/wiki/Error-Code)
-
+- [Basic Installation to index your files in Elastic Search](/nextcloud/fullnextsearch/wiki/Basic_Installation)
