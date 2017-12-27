@@ -10,13 +10,13 @@ _Note: There is no limit to the number of Platform-App to be installed, however 
 
 ### List of Providers Apps:
 
-- [Files_FullNextSearch](https://github.com/daita/files_fullnextsearch) - Index the files from your users.
+- [Files_FullNextSearch](https://github.com/nextcloud/files_fullnextsearch) - Index the files from your users.
 
 
 
 ### List of Platform Apps:
 
-- [FullNextSearch_ElasticSearch](https://github.com/daita/fullnextsearch_elasticsearch) - Use Elastic Search to index content.
+- [FullNextSearch_ElasticSearch](https://github.com/nextcloud/fullnextsearch_elasticsearch) - Use Elastic Search to index content.
 
 
 
