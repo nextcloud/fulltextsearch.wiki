@@ -11,3 +11,14 @@ The configuration regarding all app you just installed can be done from the Admi
 
 ![](https://raw.githubusercontent.com/nextcloud/fullnextsearch/master/screenshots/configuration.png)
 
+
+
+# First index
+
+Run the command:
+
+>     sudo -u www-data ./occ fullnextsearch:index
+
+
+[A complete list of the commands](/nextcloud/fullnextsearch/wiki/Commands)
+
