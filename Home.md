@@ -1,6 +1,4 @@
-Welcome into FullNextSearch Wiki!
-
-_FullNextSearch_ is the core App of a full-text search framework for your Nextcloud. 
+**Full text search** is the core App of a full-text search framework for your Nextcloud. 
 To have it operate, and get content indexed, some other Apps are needed: 
 
 - Some **Providers Apps** to extract content from your Nextcloud. 
@@ -10,13 +8,13 @@ _Note: There is no limit to the number of Platform-App to be installed, however 
 
 ### List of Providers Apps:
 
-- [Files_FullNextSearch](https://github.com/nextcloud/files_fullnextsearch) - Index the files from your users.
+- [Files_FullTextSearch](https://github.com/nextcloud/files_fulltextsearch) - Index your files.
 
 
 
 ### List of Platform Apps:
 
-- [FullNextSearch_ElasticSearch](https://github.com/nextcloud/fullnextsearch_elasticsearch) - Use Elastic Search to index content.
+- [FullTextSearch_ElasticSearch](https://github.com/nextcloud/fulltextsearch_elasticsearch) - Use Elasticsearch to index content.
 
 
 
@@ -24,4 +22,4 @@ _Note: There is no limit to the number of Platform-App to be installed, however 
 
 # Documentations
 
-- [Basic Installation to index your files in Elastic Search](/nextcloud/fullnextsearch/wiki/Basic_Installation)
+- [Basic Installation to index your files in Elasticsearch](/nextcloud/fulltextsearch/wiki/Basic_Installation)
