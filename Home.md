@@ -22,4 +22,4 @@ _Note: There is no limit to the number of Platform-App to be installed, however 
 
 # Documentations
 
-- [Basic Installation to index your files in Elasticsearch](/nextcloud/fulltextsearch/wiki/Basic_Installation)
+- [Basic Installation to index your files in Elasticsearch](/nextcloud/fulltextsearch/wiki/Basic-Installation)
