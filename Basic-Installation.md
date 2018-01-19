@@ -8,6 +8,7 @@
 ## Installation of ElasticSearch + "Ingest Attachment Plugin" on your server
 First visit the ElasticSearch documentation:
 https://www.elastic.co/guide/en/beats/libbeat/current/elasticsearch-installation.html
+
 After you installed ElasticSearch as described, you have to install the requirements:
 https://www.elastic.co/guide/en/elasticsearch/plugins/current/ingest-attachment.html
 
