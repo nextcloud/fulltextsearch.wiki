@@ -24,7 +24,7 @@ The configuration regarding all app you just installed can be done from the Admi
 
 Run the command:
 
->     sudo -u www-data ./occ fulltextsearch:index
+>     sudo -u www-data php ./occ fulltextsearch:index
 
 
 [A complete list of the commands](/nextcloud/fulltextsearch/wiki/Commands)
