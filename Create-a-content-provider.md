@@ -1,5 +1,6 @@
-Some apps in Nextcloud are generating content that you might want to make search-able for users.  
-Full text search allows any developer to easily index this content and integrate a search bar to the app. We will call '**Provider**' (or '**Content Provider**') the concept of feeding Full text search with content. 
+Some apps in Nextcloud are generating content that you might want to make search-able for users.   
+Full text search allows any developer to easily index this content and integrate a search bar to the app.   
+We will call '**Provider**' (or '**Content Provider**') the concept of feeding Full text search with content. 
 
 _Note: The **Provider** can be integrated into your app or, with enough event dispatcher and hooks, be a standalone app. (like Files_FullTextSearch)_
 
