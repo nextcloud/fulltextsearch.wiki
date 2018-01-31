@@ -500,7 +500,7 @@ the rest of the Nextcloud related setup, rest of `./docker-compose.yml`
      bind-address=0.0.0.0
      wsrep_cluster_name             = "galeranc"            # Same Cluster name for all nodes
      #wsrep_cluster_address          = "gcomm://" # too bootstrap cluster on first node
-     wsrep_cluster_address          = "gcomm://108.29.218.74,50.74.15.82"
+     wsrep_cluster_address          = "gcomm://172.16.1.7,172.16.1.8,172.16.1.9,172.16.1.10"
      wsrep_node_name                = "Node A"                            # Unique node name
      wsrep_node_incoming_address    = 172.16.1.6                            # Our external interface where application comes from
      wsrep_sync_wait                = 1                                   # If you need realy full-synchronous replication (Galera 3.6 and newer)
