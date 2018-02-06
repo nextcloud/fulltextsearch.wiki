@@ -1,0 +1,1 @@
+[Errors you might encounter while indexing with Elasticsearch](https://github.com/nextcloud/fulltextsearch_elasticsearch/wiki/Errors)
