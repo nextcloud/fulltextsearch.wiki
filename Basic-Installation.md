@@ -29,3 +29,36 @@ Run the command:
 
 [A complete list of the commands](/nextcloud/fulltextsearch/wiki/Commands)
 
+# Live index service
+
+To have your files continuously indexed, you'll need to run `fulltextsearch:live`. This can be easily achieved on systems running systemd with an unit `/etc/systemd/system/nextcloud-fulltext-elasticsearch-worker.service` file like this (make sure to adjust `WorkingDirectory` and path to `occ`):
+
+```
+[Unit]
+Description=Elasticsearch Worker for Nextcloud Fulltext Search
+After=network.target
+
+[Service]
+User=www-data
+Group=www-data
+WorkingDirectory=/var/www/nextcloud
+ExecStart=/usr/bin/php /var/www/nextcloud/occ fulltextsearch:live
+Nice=19
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
+```
+
+Enable and start:
+
+```bash
+systemctl enable nextcloud-fulltext-elasticsearch-worker.service
+systemctl start nextcloud-fulltext-elasticsearch-worker.service
+```
+
+**Note:** If you want to index external SMB shares, add this to `/usr/lib/tmpfiles.d/samba.conf`:
+
+```
+d /var/run/samba 2775 root www-data - -
+```
