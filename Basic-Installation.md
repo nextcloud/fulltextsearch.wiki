@@ -6,7 +6,6 @@
 - [Installation of Files_FullTextSearch ](https://github.com/nextcloud/files_fulltextsearch/wiki)
 
 ## Installation of ElasticSearch + "Ingest Attachment Plugin" on your server
-hello
 First visit the ElasticSearch documentation:
 https://www.elastic.co/guide/en/beats/libbeat/current/elasticsearch-installation.html
 
