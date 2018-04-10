@@ -12,6 +12,16 @@ https://www.elastic.co/guide/en/beats/libbeat/current/elasticsearch-installation
 After you installed ElasticSearch as described, you have to install the requirements:
 https://www.elastic.co/guide/en/elasticsearch/plugins/current/ingest-attachment.html
 
+### Running the elasticsearch docker container
+
+In order to run elasticsearch from the docker container, you need to install the ingest attachment plugin. Therefore you can use the following Dockerfile:
+
+```
+FROM elasticsearch
+
+RUN bin/elasticsearch-plugin install ingest-attachment
+```
+
 # Configuration
 
 The configuration regarding all app you just installed can be done from the Admin Settings page, in the **Full text search** tab:
