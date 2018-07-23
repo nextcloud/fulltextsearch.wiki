@@ -1,6 +1,9 @@
 >     ./occ fulltextsearch:index
 
-This is the main command used to index content.
+This is the main command used to index content. Options (user, users, provider, providers, ...) can be pushed using JSON:
+
+>     ./occ fulltextsearch:index "{\"users\": [\"cult\", \"test2\"], \"providers\":[\"files\", \"test\"], \"path\": \"\/test.txt\"}"
+
 
 >     ./occ fulltextsearch:stop
 
