@@ -43,6 +43,8 @@ If you have a lot of files, it's a good idea to run this in a `screen` or `tmux`
 
 # Live index service
 
+(will work with NC 14 and later)
+
 To have your files continuously indexed, you'll need to run `fulltextsearch:live`. This can be easily achieved on systems running systemd with an unit `/etc/systemd/system/nextcloud-fulltext-elasticsearch-worker.service` file like this (make sure to adjust `WorkingDirectory` and path to `occ`):
 
 ```
