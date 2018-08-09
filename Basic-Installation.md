@@ -2,7 +2,7 @@
 
 ## Installation of Nextcloud App
 - Installation of FullTextSearch : you can install the app directly from the appstore, or manually with the source from github.
-- [Installation of FullTextSearch _ElasticSearch](https://github.com/nextcloud/fulltextsearch_elasticsearch/wiki)
+- [Installation of FullTextSearch_ElasticSearch](https://github.com/nextcloud/fulltextsearch_elasticsearch/wiki)
 - [Installation of Files_FullTextSearch ](https://github.com/nextcloud/files_fulltextsearch/wiki)
 
 ## Installation of ElasticSearch + "Ingest Attachment Plugin" on your server
