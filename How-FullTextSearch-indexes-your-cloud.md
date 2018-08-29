@@ -8,11 +8,13 @@
 
 4. The _content provider_ fill the **Model/IndexDocument** with more data, like the **Title**, **Access Rights** and of course the **Content** to be indexed. Some data specific to the _content provider_ can also be saved.
 
-- **FullTextSearch** now sends the fully completed **Model/IndexDocument** to the _search platform_ for indexing.
+5. **FullTextSearch** now sends the fully completed **Model/IndexDocument** to the _search platform_ for indexing.
 
-- The _search platform_ will try to index the **Model/IndexDocument** and update the status of **Model/Index**.
+6. The _search platform_ will try to index the **Model/IndexDocument** and update the status of **Model/Index**.
 
-- **FullTextSearch** update the status of the **Index** in database, destroy the current **Model/IndexDocument** (to free memory) and will process to the next **Model/IndexDocument** in the list.
+7. **FullTextSearch** update the status of the **Index** in database, destroy the current **Model/IndexDocument** (to free memory) and will process to the next **Model/IndexDocument** in the list.  
+**FullTextSearch** will return to **step #3** until there is no more **Model/IndexDocument** in the list.
+
 
 
 ![./occ fulltextsearch:test](https://raw.githubusercontent.com/nextcloud/fulltextsearch/master/screenshots/SchemaIndexCommand.jpg)
