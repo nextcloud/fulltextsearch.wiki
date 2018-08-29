@@ -2,7 +2,7 @@
 
 - For each _content provider_ from your setup and for each user, **FullTextSearch** will ask the _content provider_ for a list of documents (**Model/IndexDocument[]**) that belongs to the current user. The object **IndexDocument** will only contains minimal/enough information about the document like its **Id** (so the list of document takes minimum memory)
 
-- **FullTextSearch** will get the list of known index from database and compare their status.  
+- **FullTextSearch** will get the list of known index from database and compare their status with the list of documents returned by the _content provider_.  
 If a document is not in the database or if the date of its last index is anterior to the date of last modification, it will be send back to the _content provider_.
 
 - The _content provider_ will fill the **Model/IndexDocument** with more data, like the **Title**, **Access Rights** and of course the **Content** to be indexed. Some data specific to the _content provider_ can also be saved.
