@@ -42,15 +42,23 @@ The interface is interactive to help you check the result and manage the errors 
 Reset the error log. All error messages are deleted from the log so the error log is empty again.
 
 
+### fulltextsearch:stop
+
+
 >     ./occ fulltextsearch:stop
 
 Because some indexing will be run as a background process, and to avoid conflict, you will need to stop others indexing process.
+
+
+### fulltextsearch:reset
 
 
 >     ./occ fulltextsearch:reset
 
 Remove the index from the search platform.
 
+
+### fulltextsearch:live
 
 
 >     ./occ fulltextsearch:live
