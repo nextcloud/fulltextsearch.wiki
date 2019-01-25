@@ -29,12 +29,17 @@ Options can be pushed using JSON:
 - _provider/providers_: provider/array of providers that will be used to retrieve content of the Nextcloud.  
 - _path_: location, can be a file or a folder. Used by the **Files content provider** only. Limit the index to the files from this location. If the file or folder does not exist, the index will be over.
 - _paused_: true/false. If set to true, index will start paused.
+- _errors_: reset Reset the errors
 
 >     ./occ fulltextsearch:index "{\"user\": \"cult\", \"providers\":[\"files\", \"test\"]}"
 
 ![./occ fulltextsearch:index](https://raw.githubusercontent.com/nextcloud/fulltextsearch/master/screenshots/OccFulltextsearchIndex.png)
 
 The interface is interactive to help you check the result and manage the errors that can occurs during the indexing.
+
+>     ./occ fulltextsearch:index "{\"errors\": \"reset\"}"
+
+Reset the error log. All error messages are deleted from the log so the error log is empty again.
 
 
 >     ./occ fulltextsearch:stop
