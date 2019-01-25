@@ -64,3 +64,14 @@ Remove the index from the search platform.
 >     ./occ fulltextsearch:live
 
 If you don't want to wait for the next tick of the cron, run this process in a screen.
+
+
+### fulltextsearch:document:platform
+
+Get some information about a indexed file
+>     ./occ fulltextsearch:document:platform [-c|--content] [--] <providerId> <documentId>
+
+```
+     ./occ fulltextsearch:document:platform --content files 1
+```
+Example for displaying content with _files_ provider for a given id
