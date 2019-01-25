@@ -64,6 +64,18 @@ Restart=always
 WantedBy=multi-user.target
 ```
 
+**Note:** If you have errors after a system reboot, maybe you have to add your database server to the _After_ and _Requires_ statements.
+
+**Note:** For mysql or mariadb it looks like:
+```
+[Unit]
+Description=Elasticsearch Worker for Nextcloud Fulltext Search
+After=network.target mysql.service
+Requires=mysql.service
+...
+```
+
+
 Enable and start:
 
 ```bash
