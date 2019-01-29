@@ -56,7 +56,8 @@ After=network.target
 User=www-data
 Group=www-data
 WorkingDirectory=/var/www/nextcloud
-ExecStart=/usr/bin/php /var/www/nextcloud/occ fulltextsearch:live
+ExecStart=/usr/bin/php /var/www/nextcloud/occ fulltextsearch:live -q
+ExecStop=/usr/bin/php /var/www/nextcloud/occ fulltextsearch:stop
 Nice=19
 Restart=always
 
