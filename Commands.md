@@ -75,3 +75,14 @@ Get some information about a indexed file
      ./occ fulltextsearch:document:platform --content files 1
 ```
 Example for displaying content with _files_ provider for a given id
+
+
+### fulltextsearch:document:provider
+
+Get some information about a indexed file with a given user id
+>    ./occ fulltextsearch:document:provider [options] [--] <userId> <providerId> <documentId>
+
+```
+     ./occ fulltextsearch:document:provider 1 files 1
+```
+Example for displaying content with _files_ provider for a given user id and file id
