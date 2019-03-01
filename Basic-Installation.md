@@ -20,7 +20,7 @@ In order to run elasticsearch from the docker container, you need to install the
 ```
 FROM elasticsearch
 
-RUN bin/elasticsearch-plugin install ingest-attachment
+RUN bin/elasticsearch-plugin install --batch ingest-attachment
 ```
 
 # Configuration
