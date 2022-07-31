@@ -25,7 +25,7 @@ MyProvider is a class that implements OCA\FullTextSearch\IFullTextSearchProvider
 
 namespace OCA\YourNameSpace\Provider;
 
-use OCA\FullTextSearch\IFullTextSearchProvider;
+use OCP\FullTextSearch\IFullTextSearchProvider;
 
 class MyProvider implements IFullTextSearchProvider {
    [...]
