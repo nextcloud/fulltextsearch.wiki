@@ -1,4 +1,7 @@
+_For a ready-to-use Full Text Search feature with Nextcloud based on Elastic Search, see https://github.com/nextcloud/fulltextsearch_elasticsearch/wiki_
+
 ### Quick documentation overview
+The following documentation aims to explain how to index content and metadata of documents stored on Nextcloud in a third-party indexation platform.
 
 Full Text Search app keep updated a collection (list) of changed documents since the last indexation.
 
