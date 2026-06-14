@@ -15,7 +15,7 @@ _Note: There is no limit to the number of Platform-App to be installed, however 
 ### List of Platform Apps:
 
 - [FullTextSearch_ElasticSearch](https://github.com/nextcloud/fulltextsearch_elasticsearch) - Use Elasticsearch to index content.
-
+- [FullTextSearch_SQL](https://github.com/jplitza/fulltextsearch_sql) - Use the Nextcloud database to index content.
 
 
 
